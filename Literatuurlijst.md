@@ -1,4 +1,3 @@
-<h1>Referenties:</h1>
 
 Alix Rule, Jean-Philippe Cointet, and Peter S. Bearman. (2014)
 Lexical shifts, substantive changes, and continuity in State of the Union discourse, 1790–2014. PNAS 2015 112: 10837-10844.
