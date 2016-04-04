@@ -1,4 +1,3 @@
-<h1>Planning:</h1>
 
 Week 14 – Uitwerken onderzoeksvraag (Het gaat er hier ook om een duidelijk beeld te krijgen wat haalbaar is in het repliceren van het eerdere onderzoek)
  
