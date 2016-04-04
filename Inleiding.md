@@ -1,4 +1,3 @@
-<h1>Inleiding:</h1>
 
 Ik heb van Maarten Marx de mogelijkheid aangeboden gekregen om een eerder onderzoek deels te repliceren op een nieuwe dataset, namelijk de Nederlandse troonredes van de afgelopen 200 jaar. Het onderzoek in kwestie is een onderzoek naar de "State of the Union" speeches uit Amerika. In dat onderzoek werd gekeken naar wat er veranderde binnen de speeches sinds ze voor het eerst werden gehouden en hoe de speeches er hedendaags uitzien. Er werd gekeken naar de verschuiving in taalgebruik en inhoud in de speeches. Dit werd gedaan om een beeld te krijgen wat de belangrijke onderwerpen in een speech waren en welke thema's behandelt werden over de jaren. 
 
