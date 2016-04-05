@@ -4,5 +4,6 @@
 
 [Planning](https://github.com/ndevisscher/Scriptie/wiki/Planning)
 
-
 [Literatuurlijst](https://github.com/ndevisscher/Scriptie/wiki/Literatuurlijst)
+
+- [**To-do lijst**](https://github.com/ndevisscher/Scriptie/wiki/To-Do)
