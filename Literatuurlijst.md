@@ -1,3 +1,4 @@
+<h3>Mogelijk bruikbare literatuur</h3>
 
 Alix Rule, Jean-Philippe Cointet, and Peter S. Bearman. (2014)
 <i>Lexical shifts, substantive changes, and continuity in State of the Union discourse, 1790–2014.</i> PNAS 2015 112: 10837-10844.
@@ -5,3 +6,7 @@ Alix Rule, Jean-Philippe Cointet, and Peter S. Bearman. (2014)
 Tausczik, Yla R., and James W. Pennebaker. <i>"The psychological meaning of words: LIWC and computerized text analysis methods."</i> Journal of language and social psychology 29.1 (2010): 24-54.
 
 Salton, Gerard, and Christopher Buckley. <i>"Term-weighting approaches in automatic text retrieval."</i> Information processing & management 24.5 (1988): 513-523.
+
+E. B. de Groot, H. Korzilius, C. Nickerson and M. Gerritsen, <i>"A Corpus Analysis of Text Themes and Photographic Themes in Managerial Forewords of Dutch-English and British Annual General Reports,"</i> in IEEE Transactions on Professional Communication, vol. 49, no. 3, pp. 217-235, Sept. 2006.
+
+<h3>Gebruikte literatuur</h3>
