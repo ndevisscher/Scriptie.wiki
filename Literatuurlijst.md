@@ -9,4 +9,6 @@ Salton, Gerard, and Christopher Buckley. <i>"Term-weighting approaches in automa
 
 E. B. de Groot, H. Korzilius, C. Nickerson and M. Gerritsen, <i>"A Corpus Analysis of Text Themes and Photographic Themes in Managerial Forewords of Dutch-English and British Annual General Reports,"</i> in IEEE Transactions on Professional Communication, vol. 49, no. 3, pp. 217-235, Sept. 2006.
 
+Gerard Salton, James Allan, Chris Buckley, and Amit Singhal. 1999. <i>Automatic analysis, theme generation, and summarization of machine-readable texts.</i> In Readings in information visualization, Stuart K. Card, Jock D. Mackinlay, and Ben Shneiderman (Eds.). Morgan Kaufmann Publishers Inc., San Francisco, CA, USA 413-418.
+
 <h3>Gebruikte literatuur</h3>
