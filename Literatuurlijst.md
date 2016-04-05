@@ -11,4 +11,6 @@ E. B. de Groot, H. Korzilius, C. Nickerson and M. Gerritsen, <i>"A Corpus Analys
 
 Gerard Salton, James Allan, Chris Buckley, and Amit Singhal. 1999. <i>Automatic analysis, theme generation, and summarization of machine-readable texts.</i> In Readings in information visualization, Stuart K. Card, Jock D. Mackinlay, and Ben Shneiderman (Eds.). Morgan Kaufmann Publishers Inc., San Francisco, CA, USA 413-418.
 
+Ryan, G. W., & Bernard, H. R. (2003). <i>Techniques to identify themes. Field methods</i>, 15(1), 85-109.
+
 <h3>Gebruikte literatuur</h3>
