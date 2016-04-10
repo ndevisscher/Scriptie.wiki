@@ -13,4 +13,8 @@ Gerard Salton, James Allan, Chris Buckley, and Amit Singhal. 1999. <i>Automatic 
 
 Ryan, G. W., & Bernard, H. R. (2003). <i>Techniques to identify themes. Field methods</i>, 15(1), 85-109.
 
+Scott, S., & Matwin, S. (1998, August). Text classification using WordNet hypernyms. <i>In Use of WordNet in natural language processing systems: Proceedings of the conference (pp. 38-44).</i>
+
+Joachims, T. (1998). Text categorization with support vector machines: Learning with many relevant features (pp. 137-142). Springer Berlin Heidelberg.
+
 <h3>Gebruikte literatuur</h3>
