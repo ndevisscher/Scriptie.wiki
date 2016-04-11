@@ -6,4 +6,4 @@ In mijn onderzoek wil ik een deel van het Amerikaanse onderzoek repliceren geric
 
 <b>(Voorlopige) Onderzoeksvraag:</b>
 
-Hoe kan de verschuiving in onderwerpen/thema's over 200 jaar troonredes worden weergegeven doormiddel van automatische tekstanalyse?
+Hoe kan de tekstanalyse techniek "word co-occurence" worden gebruikt om de verschuiving in onderwerpen/thema's over 200 jaar troonredes weer te geven?
