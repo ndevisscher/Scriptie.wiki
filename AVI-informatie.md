@@ -1,5 +1,7 @@
 De verschillende AVI-niveau's en welke leerjaren hiermee worden geassocieerd:
 
+https://en.wikipedia.org/wiki/Flesch%E2%80%93Kincaid_readability_tests
+
 - AVI start (begin groep 3) komt overeen met AVI 1
 - AVI M3  (midden groep 3) komt overeen met AVI 1 en 2
 - AVI E3 (einde groep 3) komt overeen met AVI 2 en 3
