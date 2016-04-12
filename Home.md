@@ -6,4 +6,13 @@ In mijn onderzoek wil ik een deel van het Amerikaanse onderzoek repliceren geric
 
 <b>(Voorlopige) Onderzoeksvraag:</b>
 
-Hoe kan de tekstanalyse techniek "word co-occurence" worden gebruikt om de verschuiving in onderwerpen/thema's over 200 jaar troonredes weer te geven?
+Hoe kan "word co-occurence" als tekstanalyse techniek worden gebruikt om de verschuiving in onderwerpen/thema's over 200 jaar troonredes weer te geven?
+
+<b>Deelvragen:</b>
+
+- Wat is "word co-occurence" en hoe worden deze uit teksten verzameld?
+- Hoe kan betekenis worden gegeven aan co-occurences?
+    - Hoe wordt de context van de tekst in acht gehouden?
+    - Wat voor invloed heeft de verandering van taal(gebruik) over de jaren op de analyse technieken? 
+
+
