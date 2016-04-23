@@ -9,3 +9,5 @@
 [Literatuurlijst](https://github.com/ndevisscher/Scriptie/wiki/Literatuurlijst)
 
 - [**To-do lijst**](https://github.com/ndevisscher/Scriptie/wiki/To-Do)
+
+- [**Logboek**](https://github.com/ndevisscher/Scriptie/wiki/logboek)
