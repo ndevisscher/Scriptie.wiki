@@ -17,3 +17,7 @@ Geprobeerd enkele dataframes van het ipython notebook om te zetten naar latex en
 - **26-04:** 
 
 Volledige Thesis template verwerkt in texmaker en begonnen met het aanpassen van de template voor mijn eigen scriptie
+
+- **03-05:**
+
+Inleiding verwerkt in texmaker en referenties toegevoegd. _ongeveer 3 uur._
