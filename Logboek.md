@@ -20,4 +20,4 @@ Volledige Thesis template verwerkt in texmaker en begonnen met het aanpassen van
 
 - **03-05:**
 
-Inleiding verwerkt in texmaker en referenties toegevoegd. _ongeveer 3 uur._
+Inleiding verwerkt in texmaker en referenties toegevoegd. Verder geprobeerd verdere referenties te vinden voor achtergrond van troonredes. _ongeveer 3 uur._
