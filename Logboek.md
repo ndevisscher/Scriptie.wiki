@@ -39,4 +39,8 @@ Verschillende artikelen gelezen die werden gerefereerd binnen het artikel over d
 
 -**06-05:**
 
-Doorgegaan met het lezen van de artikelen en geprobeerd de methodes toe te passen. Vooral gekeken naar hoer ik de categorieën kan induceren en of dit over de gehele co-occurence matrix gedaan moet worden of enkel over de gereduceerde matrix. _6 uur_
+Doorgegaan met het lezen van de artikelen en geprobeerd de methodes toe te passen. Vooral gekeken naar hoe ik de categorieën kan induceren en of dit over de gehele co-occurence matrix gedaan moet worden of enkel over de gereduceerde matrix. _6 uur_
+
+-**09-05:**
+
+Begonnen het gewogen netwerk te produceren vanuit zowel de volledige co-occurence set en de gereduceerde.  Hier bij het netwerk vanuit de volledige set gekeken naar de nodes die weggelaten kunnen worden omdat ze niet genoeg edges hebben. bijna het volledige netwerk kunnen bouwen waarbij alle nodes een volledig netwerk vormen. Dit moet hierna nog worden omgezet naar een graph via de louvain methode om een duidelijk beeld te vormen van de verschillende clusters. _5 uur_
